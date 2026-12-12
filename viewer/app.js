@@ -36,7 +36,8 @@
       const c = color(n.color);
       if (c) {
         el.style.setProperty("--c", c);
-        el.style.setProperty("--tint", rgba(c, n.type === "group" ? 0.06 : 0.14));
+        // Groups get a faint wash; cards stay neutral so colors read as themselves, not as brown/olive.
+        if (n.type === "group") el.style.setProperty("--tint", rgba(c, 0.05));
       }
       if (n.type === "group") {
         if (n.label) {

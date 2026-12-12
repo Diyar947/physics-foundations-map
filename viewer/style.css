@@ -32,8 +32,9 @@ html, body { margin: 0; height: 100%; overflow: hidden; background: var(--bg); c
   transition: opacity .15s, box-shadow .2s;
 }
 .node.text {
-  background: linear-gradient(var(--tint, transparent), var(--tint, transparent)), var(--card);
-  padding: 10px 14px;
+  background: var(--card);
+  border-left-width: 6px;
+  padding: 10px 14px 10px 12px;
   overflow: hidden;
   cursor: pointer;
   font-size: 15px; line-height: 1.4;
