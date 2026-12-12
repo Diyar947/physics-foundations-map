@@ -1,14 +1,18 @@
-# Rebuilds TIMELINE.md from the git history once a day (and on demand).
-# Runs once a day rather than on every push to keep Actions minutes low.
+# Rebuilds TIMELINE.md whenever the map changes (and on demand).
 name: Update timeline
 
 on:
-  schedule:
-    - cron: "30 22 * * *"
+  push:
+    branches: [main]
+    paths: [Topic_Map.canvas, tools/timeline.py]
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: timeline
+  cancel-in-progress: false
 
 jobs:
   timeline:

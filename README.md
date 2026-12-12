@@ -59,9 +59,9 @@ ch. 21 *The Master Key* (derive every result yourself), ch. 22 *Practice*, and c
 
 ## Progress over time
 
-Every edit to the map is a dated commit. Cards turn from orange to green as they are learned; the 🔶 mark keeps showing which ones carry a proof.
+The map is committed once a day, so every day of work is a dated step. Cards turn from orange to green as they are learned; the 🔶 mark keeps showing which ones carry a proof.
 
-- [`TIMELINE.md`](TIMELINE.md): day-by-day log and per-course progress, rebuilt from the git history.
+- [`TIMELINE.md`](TIMELINE.md): day-by-day log and per-course progress, rebuilt from the git history after every update.
 - The viewer's **History** panel replays the same history on the map itself.
 - [`journal/`](journal/): optional short notes per study session.
 
@@ -70,8 +70,8 @@ Every edit to the map is a dated commit. Cards turn from orange to green as they
 The map is a plain [JSON Canvas](https://jsoncanvas.org) file, so it opens in [Obsidian](https://obsidian.md)
 and in any JSON Canvas tool.
 
-- **Fork it** and recolor the cards as you learn them; set up auto-commits with
-  [docs/obsidian-git.md](docs/obsidian-git.md) to get your own timeline.
+- **Fork it** and recolor the cards as you learn them; commit once a day as in
+  [docs/updating.md](docs/updating.md) to get your own timeline.
 - **Swap the content**: the viewer and the timeline work with any `.canvas` file.
 - **Run the viewer locally**:
 
@@ -89,5 +89,5 @@ tools/timeline.py       git history → TIMELINE.md + timeline.json
 TIMELINE.md             generated progress log
 journal/                optional session notes
 docs/                   setup notes and preview image
-.github/workflows/      daily timeline update, GitHub Pages deploy
+.github/workflows/      timeline update on push, GitHub Pages deploy
 ```
