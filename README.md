@@ -6,7 +6,7 @@ Differential Equations · Mathematical Methods · Vibrations & Waves · Optics
 
 [![The topic map](docs/preview.png)](https://diyar947.github.io/physics-foundations-map/)
 
-**[Open the interactive map →](https://diyar947.github.io/physics-foundations-map/)**
+**[Open the interactive map →](https://diyar947.github.io/physics-foundations-map/)** (or open `index.html` from a local copy)
 Drag to pan, scroll or pinch to zoom, click any card to trace its links, press **H** to replay how the map grew.
 
 ---

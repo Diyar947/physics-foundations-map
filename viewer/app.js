@@ -325,12 +325,10 @@
       const res = await fetch(CANVAS_FILE, { cache: "no-cache" });
       canvas = await res.json();
     } catch (err) {
-      document.body.insertAdjacentHTML("beforeend",
-        `<div style="position:fixed;inset:0;display:grid;place-items:center;color:#ccc">Could not load ${CANVAS_FILE}. Serve this folder over HTTP (e.g. <code>python3 -m http.server</code>).</div>`);
-      return;
+      // Opened straight from disk (file://): browsers block fetch there, so let the user pick the file.
+      return askForFile();
     }
-    render();
-    fitTo(canvas.nodes, 60, false);
+    show();
     try {
       const res = await fetch(TIMELINE_FILE, { cache: "no-cache" });
       if (res.ok) {
@@ -343,6 +341,22 @@
         }
       }
     } catch (_) { /* no history available */ }
+  }
+  function show() {
+    render();
+    fitTo(canvas.nodes, 60, false);
+  }
+  function askForFile() {
+    const box = document.createElement("div");
+    box.id = "picker";
+    box.innerHTML = `<div><p>Choose <strong>${CANVAS_FILE}</strong> from this folder, or drop it here.</p>
+      <label class="pick">Open canvas<input type="file" accept=".canvas,.json" hidden></label></div>`;
+    document.body.appendChild(box);
+    const load = file => file.text().then(t => { canvas = JSON.parse(t); box.remove(); show(); })
+      .catch(() => { box.querySelector("p").textContent = "That file is not a valid canvas."; });
+    box.querySelector("input").onchange = ev => ev.target.files[0] && load(ev.target.files[0]);
+    window.addEventListener("dragover", ev => ev.preventDefault());
+    window.addEventListener("drop", ev => { ev.preventDefault(); const f = ev.dataTransfer.files[0]; if (f) load(f); });
   }
   boot();
 })();
