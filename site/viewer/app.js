@@ -148,7 +148,7 @@
     const b = bounds(nodes);
     const W = stage.clientWidth, H = stage.clientHeight;
     const k = Math.min((W - 2 * pad) / (b.x1 - b.x0), (H - 2 * pad) / (b.y1 - b.y0), 1.5);
-    const target = { k, x: (W - (b.x1 - b.x0) * k) / 2 - b.x0 * k, y: (H - (b.y1 - b.y0) * k) / 2 - b.y0 * k + 20 };
+    const target = { k, x: (W - (b.x1 - b.x0) * k) / 2 - b.x0 * k, y: (H - (b.y1 - b.y0) * k) / 2 - b.y0 * k + ($("bar").offsetParent ? 20 : 0) };
     animate ? animateTo(target) : (view = target, apply());
   }
   function animateTo(target) {
@@ -323,7 +323,9 @@
   async function boot() {
     const embedded = window.MAP_DATA;
     try {
-      const res = await fetch(CANVAS_FILE, { cache: "no-cache" });
+      // The map sits next to index.html on the website and one folder up in the repository.
+      let res = await fetch(CANVAS_FILE, { cache: "no-cache" }).catch(() => null);
+      if (!res || !res.ok) res = await fetch("../" + CANVAS_FILE, { cache: "no-cache" });
       canvas = await res.json();
     } catch (err) {
       // Opened straight from disk (file://): browsers block fetch there.

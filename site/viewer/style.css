@@ -1,12 +1,12 @@
 :root {
-  --bg: #1e1e1e;
-  --dot: #2e2e2e;
-  --card: #262626;
+  --bg: #000000;
+  --dot: #1c1c1c;
+  --card: #161616;
   --border: #3f3f3f;
   --text: #dcddde;
   --muted: #999;
   --accent: #a882ff;
-  --ui: rgba(38, 38, 38, 0.92);
+  --ui: rgba(24, 24, 24, 0.92);
   font-family: Inter, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 

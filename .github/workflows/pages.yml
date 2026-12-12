@@ -29,11 +29,11 @@ jobs:
         with:
           fetch-depth: 0
       - name: Build history for the viewer
-        run: python3 tools/timeline.py
+        run: python3 site/tools/timeline.py
       - name: Assemble site
         run: |
           mkdir _site
-          cp -r index.html viewer Topic_Map.canvas timeline.json _site/
+          cp -r site/index.html site/viewer site/timeline.json Topic_Map.canvas _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
       - id: deployment
