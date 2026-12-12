@@ -23,7 +23,7 @@
 		{
 			"id": "ee040c00bd677ebe",
 			"type": "group",
-			"label": "Mathematical Methods I",
+			"label": "Mathematical Methods",
 			"x": 1000,
 			"y": -200,
 			"width": 1030,
@@ -374,7 +374,7 @@
 		{
 			"id": "1e91cb050a025878",
 			"type": "text",
-			"text": "## Mathematical Methods I",
+			"text": "## Mathematical Methods",
 			"x": 1040,
 			"y": -160,
 			"width": 960,

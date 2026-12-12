@@ -8,7 +8,7 @@ Colors: 🟩 green = learned · 🟧 orange = key proof not done yet (🔶 marks
 | Course | 🟩 | 🟧 | 🟨 | 🟥 | ⬜ | Total |
 |---|---:|---:|---:|---:|---:|---:|
 | Differential Equations | 0 | 10 | 0 | 0 | 5 | 15 |
-| Mathematical Methods I | 0 | 14 | 0 | 0 | 4 | 18 |
+| Mathematical Methods | 0 | 14 | 0 | 0 | 4 | 18 |
 | Optics | 0 | 6 | 0 | 0 | 8 | 14 |
 | Vibrations and Waves | 0 | 12 | 0 | 0 | 1 | 13 |
 
@@ -16,6 +16,8 @@ Colors: 🟩 green = learned · 🟧 orange = key proof not done yet (🔶 marks
 
 ### Sat 12 Dec 2026
 
+- `21:10` Edited “Mathematical Methods”
+- `21:10` Edited “Mathematical Methods”
 - `19:27` Edited “DE 2 · First-Order ODEs 🔶”
 - `19:27` Edited “DE 3 · Existence–Uniqueness and Numerical Methods 🔶”
 - `19:27` Edited “DE 4 · Theory of Higher-Order Linear ODEs 🔶”
