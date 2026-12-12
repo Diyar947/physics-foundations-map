@@ -321,18 +321,26 @@
 
   // ---------------------------------------------------------------- boot
   async function boot() {
+    const embedded = window.MAP_DATA;
     try {
       const res = await fetch(CANVAS_FILE, { cache: "no-cache" });
       canvas = await res.json();
     } catch (err) {
-      // Opened straight from disk (file://): browsers block fetch there, so let the user pick the file.
-      return askForFile();
+      // Opened straight from disk (file://): browsers block fetch there.
+      // Use the copy in viewer/data.js, or let the user pick the file.
+      if (!embedded) return askForFile();
+      canvas = embedded.canvas;
     }
     show();
     try {
-      const res = await fetch(TIMELINE_FILE, { cache: "no-cache" });
-      if (res.ok) {
-        timeline = await res.json();
+      let data = null;
+      try {
+        const res = await fetch(TIMELINE_FILE, { cache: "no-cache" });
+        if (res.ok) data = await res.json();
+      } catch (_) { /* file:// */ }
+      if (!data && embedded && !location.protocol.startsWith("http")) data = embedded.timeline;
+      if (data) {
+        timeline = data;
         if (timeline.commits && timeline.commits.length > 1) {
           $("slider").max = timeline.commits.length - 1;
           buildLog();

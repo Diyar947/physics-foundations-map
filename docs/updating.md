@@ -18,7 +18,8 @@ git commit -m "map: $(date +%F)"        # PowerShell: git commit -m "map: $(Get-
 git push
 ```
 
-After the push, a GitHub Action rebuilds [`TIMELINE.md`](../TIMELINE.md) and commits it,
+After the push, a GitHub Action rebuilds [`TIMELINE.md`](../TIMELINE.md) and `viewer/data.js` (the copy that lets
+`index.html` open straight from disk) and commits them,
 which is why the next update starts with `git pull --rebase`.
 
 ## Coloring convention
