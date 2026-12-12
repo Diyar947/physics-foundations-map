@@ -157,7 +157,7 @@ def main():
     # ---- TIMELINE.md
     out = ["# Timeline", "",
            f"How `{path}` changed over time, generated from the git history by `tools/timeline.py`.",
-           "Colors: 🟩 green = learned · 🟧 orange = contains a key result to prove · ⬜ = no color. Only chapter cards are counted.", ""]
+           "Colors: 🟩 green = learned · 🟧 orange = key proof not done yet (🔶 marks chapters with a key proof) · ⬜ = no color. Only chapter cards are counted.", ""]
 
     out += ["## Progress now", "", "| Course | " + " | ".join(COLOR_EMOJI[c] for c in ["4", "2", "3", "1", None]) + " | Total |",
             "|---|" + "---:|" * 6]

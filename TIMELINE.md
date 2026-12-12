@@ -1,7 +1,7 @@
 # Timeline
 
 How `Topic_Map.canvas` changed over time, generated from the git history by `tools/timeline.py`.
-Colors: 🟩 green = learned · 🟧 orange = contains a key result to prove · ⬜ = no color. Only chapter cards are counted.
+Colors: 🟩 green = learned · 🟧 orange = key proof not done yet (🔶 marks chapters with a key proof) · ⬜ = no color. Only chapter cards are counted.
 
 ## Progress now
 

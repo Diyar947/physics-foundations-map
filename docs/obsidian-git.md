@@ -59,8 +59,8 @@ The timeline reads colors, so keep them consistent:
 
 | Color | Meaning |
 |---|---|
-| 🟧 orange | the chapter contains a key result you can prove |
-| 🟩 green | learned: you can explain it and redo its proof without notes |
+| 🟧 orange | the chapter has a key result to prove (marked 🔶 in its title), not done yet |
+| 🟩 green | learned: you can explain it and redo its proof without notes; keep the 🔶 |
 | no color | not started / no key proof |
 
 ## 4. Seeing the history

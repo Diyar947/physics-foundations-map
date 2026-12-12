@@ -52,7 +52,7 @@
 		{
 			"id": "aab7173ee38ff5dc",
 			"type": "text",
-			"text": "**DE 2** · First-Order ODEs",
+			"text": "**DE 2** · First-Order ODEs 🔶",
 			"x": -1330,
 			"y": -30,
 			"width": 300,
@@ -62,7 +62,7 @@
 		{
 			"id": "922e51732c3db6c1",
 			"type": "text",
-			"text": "**DE 3** · Existence–Uniqueness and Numerical Methods",
+			"text": "**DE 3** · Existence–Uniqueness and Numerical Methods 🔶",
 			"x": -1000,
 			"y": -30,
 			"width": 300,
@@ -72,7 +72,7 @@
 		{
 			"id": "cbb32062dd508711",
 			"type": "text",
-			"text": "**DE 4** · Theory of Higher-Order Linear ODEs",
+			"text": "**DE 4** · Theory of Higher-Order Linear ODEs 🔶",
 			"x": -1660,
 			"y": 90,
 			"width": 300,
@@ -91,7 +91,7 @@
 		{
 			"id": "cac1baa4acfebe35",
 			"type": "text",
-			"text": "**DE 6** · Nonhomogeneous Linear ODEs",
+			"text": "**DE 6** · Nonhomogeneous Linear ODEs 🔶",
 			"x": -1000,
 			"y": 90,
 			"width": 300,
@@ -110,7 +110,7 @@
 		{
 			"id": "8894a0f6ab343f23",
 			"type": "text",
-			"text": "**DE 8** · Series Solutions and Frobenius Method",
+			"text": "**DE 8** · Series Solutions and Frobenius Method 🔶",
 			"x": -1330,
 			"y": 210,
 			"width": 300,
@@ -120,7 +120,7 @@
 		{
 			"id": "b8f407bbd3c2d0c4",
 			"type": "text",
-			"text": "**DE 9** · Laplace Transform",
+			"text": "**DE 9** · Laplace Transform 🔶",
 			"x": -1000,
 			"y": 210,
 			"width": 300,
@@ -148,7 +148,7 @@
 		{
 			"id": "91303a4af6b8429f",
 			"type": "text",
-			"text": "**DE 12** · Fourier Series",
+			"text": "**DE 12** · Fourier Series 🔶",
 			"x": -1000,
 			"y": 330,
 			"width": 300,
@@ -158,7 +158,7 @@
 		{
 			"id": "5f4fdd60a74c3a46",
 			"type": "text",
-			"text": "**DE 13** · First- and Second-Order PDEs",
+			"text": "**DE 13** · First- and Second-Order PDEs 🔶",
 			"x": -1660,
 			"y": 450,
 			"width": 300,
@@ -168,7 +168,7 @@
 		{
 			"id": "5d869caff08e9103",
 			"type": "text",
-			"text": "**DE 14** · Separation of Variables",
+			"text": "**DE 14** · Separation of Variables 🔶",
 			"x": -1330,
 			"y": 450,
 			"width": 300,
@@ -178,7 +178,7 @@
 		{
 			"id": "ac1418c532961958",
 			"type": "text",
-			"text": "**DE 15** · Sturm–Liouville Theory",
+			"text": "**DE 15** · Sturm–Liouville Theory 🔶",
 			"x": -1000,
 			"y": 450,
 			"width": 300,
@@ -198,7 +198,7 @@
 		{
 			"id": "8e62f5a9093c70e5",
 			"type": "text",
-			"text": "**MMP 1** · Complex Numbers and Roots",
+			"text": "**MMP 1** · Complex Numbers and Roots 🔶",
 			"x": 1040,
 			"y": -30,
 			"width": 300,
@@ -217,7 +217,7 @@
 		{
 			"id": "2f0c169058fbb633",
 			"type": "text",
-			"text": "**MMP 3** · Analytic Functions, Cauchy–Riemann",
+			"text": "**MMP 3** · Analytic Functions, Cauchy–Riemann 🔶",
 			"x": 1700,
 			"y": -30,
 			"width": 300,
@@ -227,7 +227,7 @@
 		{
 			"id": "9463ae62a27b5830",
 			"type": "text",
-			"text": "**MMP 4** · Complex Integration, Cauchy's Theorem",
+			"text": "**MMP 4** · Complex Integration, Cauchy's Theorem 🔶",
 			"x": 1040,
 			"y": 90,
 			"width": 300,
@@ -237,7 +237,7 @@
 		{
 			"id": "459b5f7108abfe80",
 			"type": "text",
-			"text": "**MMP 5** · Cauchy Integral Formula and Consequences",
+			"text": "**MMP 5** · Cauchy Integral Formula and Consequences 🔶",
 			"x": 1370,
 			"y": 90,
 			"width": 300,
@@ -247,7 +247,7 @@
 		{
 			"id": "79cb2af1afd24b06",
 			"type": "text",
-			"text": "**MMP 6** · Taylor and Laurent Series",
+			"text": "**MMP 6** · Taylor and Laurent Series 🔶",
 			"x": 1700,
 			"y": 90,
 			"width": 300,
@@ -257,7 +257,7 @@
 		{
 			"id": "dac3f54b1af083f1",
 			"type": "text",
-			"text": "**MMP 7** · Residue Theorem",
+			"text": "**MMP 7** · Residue Theorem 🔶",
 			"x": 1040,
 			"y": 210,
 			"width": 300,
@@ -267,7 +267,7 @@
 		{
 			"id": "f5b494ad5ccb8d94",
 			"type": "text",
-			"text": "**MMP 8** · Evaluation of Real Integrals",
+			"text": "**MMP 8** · Evaluation of Real Integrals 🔶",
 			"x": 1370,
 			"y": 210,
 			"width": 300,
@@ -277,7 +277,7 @@
 		{
 			"id": "31788cbfa143398d",
 			"type": "text",
-			"text": "**MMP 9** · Conformal Mapping and Physical Applications",
+			"text": "**MMP 9** · Conformal Mapping and Physical Applications 🔶",
 			"x": 1700,
 			"y": 210,
 			"width": 300,
@@ -287,7 +287,7 @@
 		{
 			"id": "b3dc8b743e81e2b9",
 			"type": "text",
-			"text": "**MMP 10** · Matrices, Determinants, Inverses",
+			"text": "**MMP 10** · Matrices, Determinants, Inverses 🔶",
 			"x": 1040,
 			"y": 330,
 			"width": 300,
@@ -297,7 +297,7 @@
 		{
 			"id": "abfe202a542aa687",
 			"type": "text",
-			"text": "**MMP 11** · Special Matrices",
+			"text": "**MMP 11** · Special Matrices 🔶",
 			"x": 1370,
 			"y": 330,
 			"width": 300,
@@ -307,7 +307,7 @@
 		{
 			"id": "6cbcf134b592dab6",
 			"type": "text",
-			"text": "**MMP 12** · Vector Spaces and the Four Subspaces",
+			"text": "**MMP 12** · Vector Spaces and the Four Subspaces 🔶",
 			"x": 1700,
 			"y": 330,
 			"width": 300,
@@ -317,7 +317,7 @@
 		{
 			"id": "0ac7ac21c7c4d760",
 			"type": "text",
-			"text": "**MMP 13** · Eigenvalues and Diagonalization",
+			"text": "**MMP 13** · Eigenvalues and Diagonalization 🔶",
 			"x": 1040,
 			"y": 450,
 			"width": 300,
@@ -336,7 +336,7 @@
 		{
 			"id": "b8f43cacc4412247",
 			"type": "text",
-			"text": "**MMP 15** · Vector Algebra and Differential Operators",
+			"text": "**MMP 15** · Vector Algebra and Differential Operators 🔶",
 			"x": 1700,
 			"y": 450,
 			"width": 300,
@@ -346,7 +346,7 @@
 		{
 			"id": "1b29222baf18b509",
 			"type": "text",
-			"text": "**MMP 16** · Line/Surface Integrals and Integral Theorems",
+			"text": "**MMP 16** · Line/Surface Integrals and Integral Theorems 🔶",
 			"x": 1040,
 			"y": 570,
 			"width": 300,
@@ -384,7 +384,7 @@
 		{
 			"id": "28e395f421c2ab4f",
 			"type": "text",
-			"text": "**V&W 1** · Simple Harmonic Motion",
+			"text": "**V&W 1** · Simple Harmonic Motion 🔶",
 			"x": -1660,
 			"y": 1570,
 			"width": 300,
@@ -394,7 +394,7 @@
 		{
 			"id": "edb25b6c68a18a78",
 			"type": "text",
-			"text": "**V&W 2** · Damped Harmonic Oscillator",
+			"text": "**V&W 2** · Damped Harmonic Oscillator 🔶",
 			"x": -1330,
 			"y": 1570,
 			"width": 300,
@@ -404,7 +404,7 @@
 		{
 			"id": "f40cbda5d0fe413f",
 			"type": "text",
-			"text": "**V&W 3** · Forced Oscillations",
+			"text": "**V&W 3** · Forced Oscillations 🔶",
 			"x": -1000,
 			"y": 1570,
 			"width": 300,
@@ -414,7 +414,7 @@
 		{
 			"id": "13a51070613bb200",
 			"type": "text",
-			"text": "**V&W 4** · Coupled Oscillators",
+			"text": "**V&W 4** · Coupled Oscillators 🔶",
 			"x": -1660,
 			"y": 1690,
 			"width": 300,
@@ -424,7 +424,7 @@
 		{
 			"id": "987b92f70d35c5fb",
 			"type": "text",
-			"text": "**V&W 5** · Travelling Waves",
+			"text": "**V&W 5** · Travelling Waves 🔶",
 			"x": -1330,
 			"y": 1690,
 			"width": 300,
@@ -434,7 +434,7 @@
 		{
 			"id": "b459da51634c616f",
 			"type": "text",
-			"text": "**V&W 6** · Standing Waves",
+			"text": "**V&W 6** · Standing Waves 🔶",
 			"x": -1000,
 			"y": 1690,
 			"width": 300,
@@ -444,7 +444,7 @@
 		{
 			"id": "e83d9cb8e5e698b4",
 			"type": "text",
-			"text": "**V&W 7** · Interference and Diffraction of Waves",
+			"text": "**V&W 7** · Interference and Diffraction of Waves 🔶",
 			"x": -1660,
 			"y": 1810,
 			"width": 300,
@@ -454,7 +454,7 @@
 		{
 			"id": "0b1c5792814dc407",
 			"type": "text",
-			"text": "**V&W 8** · Dispersion of Waves",
+			"text": "**V&W 8** · Dispersion of Waves 🔶",
 			"x": -1330,
 			"y": 1810,
 			"width": 300,
@@ -464,7 +464,7 @@
 		{
 			"id": "8ba705d6222ac7db",
 			"type": "text",
-			"text": "**V&W 9** · Transmission Lines and Impedance",
+			"text": "**V&W 9** · Transmission Lines and Impedance 🔶",
 			"x": -1000,
 			"y": 1810,
 			"width": 300,
@@ -474,7 +474,7 @@
 		{
 			"id": "80ec5926e2eb2dda",
 			"type": "text",
-			"text": "**V&W 10** · Fourier Transform and Wave Packets",
+			"text": "**V&W 10** · Fourier Transform and Wave Packets 🔶",
 			"x": -1660,
 			"y": 1930,
 			"width": 300,
@@ -484,7 +484,7 @@
 		{
 			"id": "7823ec8e460665ed",
 			"type": "text",
-			"text": "**V&W 11** · Dispersive Media: Plasma and Conductors",
+			"text": "**V&W 11** · Dispersive Media: Plasma and Conductors 🔶",
 			"x": -1330,
 			"y": 1930,
 			"width": 300,
@@ -494,7 +494,7 @@
 		{
 			"id": "8e40fb5db385dd1b",
 			"type": "text",
-			"text": "**V&W 12** · Multidimensional Waves and Waveguides",
+			"text": "**V&W 12** · Multidimensional Waves and Waveguides 🔶",
 			"x": -1000,
 			"y": 1930,
 			"width": 300,
@@ -532,7 +532,7 @@
 		{
 			"id": "f84ce810f9220d4c",
 			"type": "text",
-			"text": "**Optics 2** · Electromagnetic Theory",
+			"text": "**Optics 2** · Electromagnetic Theory 🔶",
 			"x": 1370,
 			"y": 1570,
 			"width": 300,
@@ -551,7 +551,7 @@
 		{
 			"id": "e3235b64495b276d",
 			"type": "text",
-			"text": "**Optics 4** · Light in Matter, Origin of Refractive Index",
+			"text": "**Optics 4** · Light in Matter, Origin of Refractive Index 🔶",
 			"x": 1040,
 			"y": 1690,
 			"width": 300,
@@ -570,7 +570,7 @@
 		{
 			"id": "4846e1f47f031cd6",
 			"type": "text",
-			"text": "**Optics 6** · Reflection, Refraction, Fresnel Equations",
+			"text": "**Optics 6** · Reflection, Refraction, Fresnel Equations 🔶",
 			"x": 1700,
 			"y": 1690,
 			"width": 300,
@@ -598,7 +598,7 @@
 		{
 			"id": "33465c8676efad0f",
 			"type": "text",
-			"text": "**Optics 9** · Polarization",
+			"text": "**Optics 9** · Polarization 🔶",
 			"x": 1700,
 			"y": 1810,
 			"width": 300,
@@ -608,7 +608,7 @@
 		{
 			"id": "362febc2a7d581f9",
 			"type": "text",
-			"text": "**Optics 10** · Interference",
+			"text": "**Optics 10** · Interference 🔶",
 			"x": 1040,
 			"y": 1930,
 			"width": 300,
@@ -627,7 +627,7 @@
 		{
 			"id": "8d503490d2c74847",
 			"type": "text",
-			"text": "**Optics 12** · Diffraction",
+			"text": "**Optics 12** · Diffraction 🔶",
 			"x": 1700,
 			"y": 1930,
 			"width": 300,
@@ -745,7 +745,7 @@
 		{
 			"id": "3d4dcd6fc8845fa8",
 			"type": "text",
-			"text": "## Physics Topic Map\n**Differential Equations · Mathematical Methods · Vibrations & Waves · Optics**\n\n- **Groups** = courses, **cards** = chapters.\n- 🟧 **Orange card** = contains a key result you can prove 🔶.\n- **Colored cards in the middle** = ideas shared across courses; each idea's arrows have its own color.\n- **White arrows** = direct links between two chapters (labelled).\n- Drag cards around, pull an arrow from a card's edge, double-click an arrow to label it.",
+			"text": "## Physics Topic Map\n**Differential Equations · Mathematical Methods · Vibrations & Waves · Optics**\n\n- **Groups** = courses, **cards** = chapters.\n- 🔶 = the chapter contains a key result you can prove.\n- 🟧 **Orange card** = proof not done yet; 🟩 **green card** = learned (the 🔶 stays).\n- **Colored cards in the middle** = ideas shared across courses; each idea's arrows have its own color.\n- **White arrows** = direct links between two chapters (labelled).\n- Drag cards around, pull an arrow from a card's edge, double-click an arrow to label it.",
 			"x": -560,
 			"y": -200,
 			"width": 1480,

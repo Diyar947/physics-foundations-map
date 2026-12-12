@@ -29,8 +29,9 @@ something already understood instead of starting from zero.
 | **Common Backbone** (centre) | seven ideas shared across courses |
 | **Colored arrows** | one color per backbone idea, pointing to every chapter where it appears |
 | **White arrows** | direct chapter-to-chapter links, labelled with the reason |
-| 🟧 **Orange card** | the chapter contains a key result worth proving yourself |
-| 🟩 **Green card** | learned: explained and proved without notes |
+| 🔶 | the chapter contains a key result worth proving yourself |
+| 🟧 **Orange card** | that proof is not done yet |
+| 🟩 **Green card** | learned: explained and proved without notes (the 🔶 stays) |
 
 ### The backbone
 
@@ -58,7 +59,7 @@ ch. 21 *The Master Key* (derive every result yourself), ch. 22 *Practice*, and c
 
 ## Progress over time
 
-Every edit to the map is a dated commit. Cards turn from orange to green as they are learned.
+Every edit to the map is a dated commit. Cards turn from orange to green as they are learned; the 🔶 mark keeps showing which ones carry a proof.
 
 - [`TIMELINE.md`](TIMELINE.md): day-by-day log and per-course progress, rebuilt from the git history.
 - The viewer's **History** panel replays the same history on the map itself.
