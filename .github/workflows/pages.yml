@@ -1,0 +1,40 @@
+# Publishes the interactive viewer to GitHub Pages.
+# Skipped while the repository is private; it starts working once the repository
+# is public and Settings → Pages → Source is set to "GitHub Actions".
+name: Deploy viewer
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Build history for the viewer
+        run: python3 tools/timeline.py
+      - name: Assemble site
+        run: |
+          mkdir _site
+          cp -r index.html viewer Topic_Map.canvas timeline.json _site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+      - id: deployment
+        uses: actions/deploy-pages@v4

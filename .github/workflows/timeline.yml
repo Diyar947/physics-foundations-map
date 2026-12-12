@@ -1,0 +1,31 @@
+# Rebuilds TIMELINE.md from the git history once a day (and on demand).
+# Runs once a day rather than on every push to keep Actions minutes low.
+name: Update timeline
+
+on:
+  schedule:
+    - cron: "30 22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  timeline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: python3 tools/timeline.py
+      - name: Commit TIMELINE.md if it changed
+        run: |
+          if git diff --quiet -- TIMELINE.md; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add TIMELINE.md
+          git commit -m "Update timeline"
+          git push

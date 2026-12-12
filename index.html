@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Physics Topic Map</title>
+  <meta name="description" content="An interactive map of four undergraduate physics foundations: Differential Equations, Mathematical Methods, Vibrations & Waves, and Optics.">
+  <link rel="stylesheet" href="viewer/style.css">
+</head>
+<body>
+  <div id="stage" tabindex="0" aria-label="Topic map canvas">
+    <div id="world">
+      <svg id="edges" xmlns="http://www.w3.org/2000/svg"></svg>
+      <div id="nodes"></div>
+    </div>
+  </div>
+
+  <header id="bar">
+    <span class="brand">Physics Topic Map</span>
+    <input id="search" type="search" placeholder="Find a card…" autocomplete="off">
+    <button id="zoom-out" title="Zoom out (−)">−</button>
+    <button id="zoom-in" title="Zoom in (+)">+</button>
+    <button id="fit" title="Fit to screen (F)">Fit</button>
+    <button id="history-toggle" title="Show how the map changed over time (H)" hidden>History</button>
+  </header>
+
+  <aside id="history" hidden>
+    <div class="history-head">
+      <strong>History</strong>
+      <button id="history-close" title="Close">×</button>
+    </div>
+    <div class="history-controls">
+      <button id="play" title="Replay">▶</button>
+      <input id="slider" type="range" min="0" max="0" value="0">
+    </div>
+    <div id="history-date"></div>
+    <ol id="history-log"></ol>
+  </aside>
+
+  <div id="hint">Drag to pan · scroll or pinch to zoom · click a card to trace its links</div>
+  <script src="viewer/markdown.js"></script>
+  <script src="viewer/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+# Generated locally by tools/timeline.py (the site build regenerates it)
+timeline.json
+# Obsidian / OS noise
+.obsidian/
+.trash/
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
