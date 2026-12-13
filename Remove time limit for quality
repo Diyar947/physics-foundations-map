@@ -43,17 +43,20 @@ ideas they share are drawn as arrows.
   complex exponential, wave equation, resonance.
 - White arrows are direct links between two chapters, with the reason written on them.
 
-How the map changes day by day is in [site/TIMELINE.md](site/TIMELINE.md), and the daily notes are in
+How the map changes step by step is in [site/TIMELINE.md](site/TIMELINE.md), and the notes are in
 [Learning Log](Learning%20Log/).
 
 ## Resources
 
-| Course | Main book | Support |
+| Course | Book I use | Free online |
 |---|---|---|
-| Differential Equations | Gilbert Strang, *Differential Equations and Linear Algebra* | MIT OCW 18.03 |
-| Mathematical Methods | Mary L. Boas, *Mathematical Methods in the Physical Sciences* | Tristan Needham, *Visual Complex Analysis* |
-| Vibrations & Waves | George C. King, *Vibrations and Waves* | MIT OCW 8.03 |
-| Optics | Eugene Hecht, *Optics* | Daniel Fleisch, *A Student's Guide to Maxwell's Equations* |
+| Differential Equations | Gilbert Strang, *Differential Equations and Linear Algebra* | [MIT OCW 18.03SC](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/), [MIT OCW 18.06SC](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/) |
+| Mathematical Methods | Mary L. Boas, *Mathematical Methods in the Physical Sciences* | [MIT OCW 18.04](https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/) (complex variables) |
+| Vibrations & Waves | George C. King, *Vibrations and Waves* | [MIT OCW 8.03SC](https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/), [Feynman Lectures](https://www.feynmanlectures.caltech.edu/) Vol. I ch. 21–25, 47–51 |
+| Optics | Eugene Hecht, *Optics* | [OpenStax University Physics Vol. 3](https://openstax.org/details/books/university-physics-volume-3), [Feynman Lectures](https://www.feynmanlectures.caltech.edu/) Vol. I ch. 26–36 |
+
+Don't have these books? Use whatever you have on the same topics; any decent text works, and the free links above are enough on their own.
+Also worth having: Tristan Needham, *Visual Complex Analysis*, and Daniel Fleisch, *A Student's Guide to Maxwell's Equations*.
 
 For the method: Jakob Schwichtenberg, *Teach Yourself Physics*, ch. 21 *The Master Key*, ch. 22 *Practice*, ch. 16 *Mathematics*.
 
